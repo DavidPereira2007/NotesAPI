@@ -5,7 +5,7 @@ using System.IdentityModel.Tokens.Jwt;
 using System.Security.Claims;
 using System.Text;
 using NoteAPI.Data;
-//using NoteAPI.DTOs;
+using NoteAPI.DTOs;
 using NoteAPI.Models;
 
 namespace NoteAPI.Services;
